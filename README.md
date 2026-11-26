@@ -12,10 +12,14 @@ The majority of content remains under [CC-BY-NC 4.0](https://creativecommons.org
 
 Some fonts and assets have **separate** licences (or remain all-rights-reserved). Check the local licence / credits files next to those assets before redistributing. The repository CC-BY-NC does **not** relicense third-party works.
 
-### Ez-added colour emoji fonts
+### Bundled UI outlines
 
-- **Twemoji Mozilla** (`Fonts/Twemoji/`): [mozilla/twemoji-colr](https://github.com/mozilla/twemoji-colr) v0.7.0. Graphics from [Twemoji](https://github.com/twitter/twemoji) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); packaging code Apache 2.0. See [`LICENSE.txt`](osu.Game.Resources/Fonts/Twemoji/LICENSE.txt).
-- **Noto Color Emoji** (`Fonts/Emoji/NotoColorEmoji-Regular.ttf`): under [OFL](osu.Game.Resources/Fonts/Emoji/OFL.txt).
+- **Inter Variable** (`Fonts/Inter/InterVariable.ttf`, `InterVariable-Italic.ttf`): [SIL OFL](osu.Game.Resources/Fonts/Inter/OFL.txt). Replaces former Torus / Torus Alternate / Venera / Inter BMFont lookups.
+- **Noto Sans SC** (`Fonts/Noto/`, 仅简体中文): Apache 2.0 — [`Fonts/Noto/README.md`](osu.Game.Resources/Fonts/Noto/README.md).
+
+### Emoji 轮廓字（均在 `Fonts/Emoji/`）
+
+- 彩色：`NotoColorEmoji-Regular.ttf`、`Twemoji.Mozilla.ttf`；单色：`NotoEmoji-Regular.ttf` — 见 [`SOURCES.md`](osu.Game.Resources/Fonts/Emoji/SOURCES.md)。
 
 ### Third-party backgrounds (`Textures/Backgrounds/bg1`–`bg5`)
 
