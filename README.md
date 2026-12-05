@@ -12,14 +12,9 @@ The majority of content remains under [CC-BY-NC 4.0](https://creativecommons.org
 
 Some fonts and assets have **separate** licences (or remain all-rights-reserved). Check the local licence / credits files next to those assets before redistributing. The repository CC-BY-NC does **not** relicense third-party works.
 
-### Bundled UI outlines
+### Bundled fonts
 
-- **Inter Variable** (`Fonts/Inter/InterVariable.ttf`, `InterVariable-Italic.ttf`): [SIL OFL](osu.Game.Resources/Fonts/Inter/OFL.txt). Replaces former Torus / Torus Alternate / Venera / Inter BMFont lookups.
-- **Noto Sans SC** (`Fonts/Noto/`, 仅简体中文): Apache 2.0 — [`Fonts/Noto/README.md`](osu.Game.Resources/Fonts/Noto/README.md).
-
-### Emoji 轮廓字（均在 `Fonts/Emoji/`）
-
-- 彩色：`NotoColorEmoji-Regular.ttf`、`Twemoji.Mozilla.ttf`；单色：`NotoEmoji-Regular.ttf` — 见 [`SOURCES.md`](osu.Game.Resources/Fonts/Emoji/SOURCES.md)。
+随包 TTF 均在 [`osu.Game.Resources/Fonts/`](osu.Game.Resources/Fonts/SOURCES.md)（无子目录）。清单、分工与许可见 [`SOURCES.md`](osu.Game.Resources/Fonts/SOURCES.md)。
 
 ### Third-party backgrounds (`Textures/Backgrounds/bg1`–`bg5`)
 
