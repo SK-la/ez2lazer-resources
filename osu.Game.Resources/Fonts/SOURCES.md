@@ -17,9 +17,10 @@
 
 | 文件 | 作用 | 许可 |
 |------|------|------|
-| `NotoColorEmoji-Regular.ttf` | 彩色 emoji | [`OFL_NotoEmoji.txt`](OFL_NotoEmoji.txt) |
-| `NotoEmoji-Regular.ttf` | 单色 emoji 轮廓 | `OFL_NotoEmoji.txt` |
-| `Twemoji.Mozilla.ttf` | 彩色 emoji（备用） | [`LICENSE_Emoji.txt`](LICENSE_Emoji.txt) |
+| `NotoEmoji-Regular.ttf` | 单色 emoji 轮廓回退 | [`OFL_NotoEmoji.txt`](OFL_NotoEmoji.txt) |
+| `Twemoji.Mozilla.ttf` | 彩色 emoji 备用 | [`LICENSE_Emoji.txt`](LICENSE_Emoji.txt) |
+
+彩色内联 emoji 以鸿蒙 `HMOSColorEmojiCompat` / `HMOSColorEmojiFlags` 为主；不再随包 Google Noto Color Emoji。
 
 ## 校验
 
