@@ -9,6 +9,9 @@ layout(location = 1) out vec4 v_Colour;
 layout(location = 2) out vec2 v_TexCoord;
 layout(location = 3) out vec4 v_TexRect;
 layout(location = 4) out vec2 v_BlendRange;
+layout(location = 5) out mediump float v_UseVertexMask;
+layout(location = 6) out highp vec4 v_MaskingRect;
+layout(location = 7) out highp vec4 v_MaskParameters;
 
 layout(std140, set = 1, binding = 0) uniform m_CursorTrailParameters
 {
@@ -27,6 +30,9 @@ void main(void)
     v_TexCoord = m_TexCoord;
     v_TexRect = m_TexRect;
     v_BlendRange = vec2(0.0);
+    v_UseVertexMask = 0.0;
+    v_MaskingRect = vec4(0.0);
+    v_MaskParameters = vec4(0.0);
 
     gl_Position = g_ProjMatrix * vec4(m_Position, 1.0, 1.0);
 }
