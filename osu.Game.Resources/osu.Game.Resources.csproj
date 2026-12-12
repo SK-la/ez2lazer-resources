@@ -74,7 +74,7 @@
   </ItemGroup>
   <ItemGroup>
     <!-- Resolves references to LocalisableString. -->
-    <PackageReference Include="ez2lazer.Framework" Version="2026.1113.0">
+    <PackageReference Include="ez2lazer.Framework" Version="2026.1212.0">
       <PrivateAssets>all</PrivateAssets>
     </PackageReference>
   </ItemGroup>
